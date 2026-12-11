@@ -1,0 +1,75 @@
+<p align="center"><img src="book/images/cover.jpg" width="320" alt="Solving Production AI Challenges by Sanjoy Kumar Malik"></p>
+
+# Solving Production AI Challenges
+
+The full text of *Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects*, for CTOs, Heads of AI, Chief AI Officers and Principal Architects. One Markdown file per chapter; diagrams are Mermaid, which GitHub renders in place.
+
+**Read the book:** start at [book/](book/README.md), which has a linked table of contents. The [annotated table of contents](book/000c-annotated-table-of-contents.md) maps every challenge to its symptom, leadership decision, affected platform component and acceptance test.
+
+**Repository:** https://github.com/sanjoykumarmalik/solving-production-ai-challenges
+
+**Sources:** [SOURCES.md](SOURCES.md) is the book's Appendix B: every chapter's references, in chapter order, with retrieval dates. It is kept here so it can be updated after publication; edit it directly and give each changed entry a new date.
+
+## What the book covers
+
+Chapter 1 defines the **Enterprise Agent Fleet Platform**, one running system that every later chapter refers to, with fixed identifiers for its components (F1–F8, X1–X10), external systems (S1–S9), contracts (K1–K8) and workload assumptions (A1–A12). Chapters 2 to 102 each address one production AI challenge and answer four questions:
+
+1. What exactly is the challenge?
+2. What evidence establishes its cause?
+3. What should I direct my engineering teams to do?
+4. How will we verify that the solution works?
+
+Every challenge chapter uses the same six sections: *Decision brief, Diagnosis, Prescriptive solution, Engineering execution, Verification* and *Leadership directive*.
+
+| Part | Subject | Chapters |
+| :--- | :--- | :--- |
+| I | The Enterprise Agent Fleet Platform | [1](book/001-enterprise-agent-fleet-platform.md) |
+| II | Architecture decisions, workflow design, and boundaries of agent autonomy | [2](book/002-demo-agent-replace-workflow.md)–9 |
+| III | Data quality, enterprise context, retrieval, grounding, and memory | [10](book/010-policy-retired-last-quarter.md)–19 |
+| IV | Model behavior, prompt changes, routing, and fallback | [20](book/020-prompt-edit-broke-forty.md)–27 |
+| V | Agent orchestration, durable execution, tool use, and enterprise integration | [28](book/028-timeout-after-booking-retry.md)–39 |
+| VI | Evaluation, quality assurance, and human oversight | [40](book/040-cannot-tell-agent-better.md)–49 |
+| VII | Security, privacy, tenant isolation, and governance | [50](book/050-carrier-email-cancel-order.md)–59 |
+| VIII | Production scaling, capacity, performance, and tenant fairness | [60](book/060-forecast-outage-exceptions.md)–74 |
+| IX | Reliability, failure containment, and disaster recovery | [75](book/075-slow-dependency-took-down-everything.md)–84 |
+| X | Observability, incident diagnosis, and response | [85](book/085-cannot-reconstruct-what-agent-did.md)–91 |
+| XI | Release engineering, fleet operations, and team ownership | [92](book/092-canary-healthy-outcomes-days-later.md)–97 |
+| XII | AI FinOps, unit economics, and business value | [98](book/098-cost-of-one-resolution.md)–102 |
+
+## Labels
+
+Every incident narrative is marked **Illustrative incident**: it is constructed for teaching and describes no specific organization, customer or event. Every number carries one of these labels:
+
+| Label | Meaning |
+| :--- | :--- |
+| Calculated expectation | Arithmetic from stated assumptions. Redo it with your own figures. |
+| Simulated result | Output of a model or simulation shown in the chapter, which you can rebuild and rerun. |
+| Measured | A figure taken from a cited primary source. |
+
+The book uses no company or person names, real or fictitious. Systems and roles appear by function (*order service*, *carrier API*, *platform owner*, *Tenant A*); real names appear only in reference entries.
+
+## Layout
+
+| Path | What it contains |
+| :--- | :--- |
+| `book/README.md` | Linked table of contents by part. |
+| `book/000a-title-and-copyright.md` to `book/000c-annotated-table-of-contents.md` | Front matter: title and copyright, preface, annotated table of contents. |
+| `book/001-*.md` to `book/102-*.md` | The 102 chapters, named `NNN-slug.md`. Numbers and slugs never change between editions. |
+| `book/103-appendix-a-platform-reference.md` | Appendix A: external systems, components, contracts, workload assumptions, capacity and the component-to-chapter index, reproduced from Chapter 1. |
+| `book/104-appendix-b-source-list.md` | Appendix B: pointer to `SOURCES.md`. |
+| `book/105-acronyms-and-abbreviations.md`, `book/106-index.md` | Acronyms and a section-level index. |
+| `book/107-about-the-author.md` | About the author. |
+| `book/images/` | Cover image. |
+| `SOURCES.md` | Every chapter's references with retrieval dates. |
+
+## Disclaimer
+
+Everything here (text, code, configuration, queries, runbooks, decision tables and figures) is provided "as is", without warranty of any kind. Workload figures, capacities, costs and service objectives are illustrative assumptions, not benchmarks. The author accepts no liability for any damages, charges, financial loss, data loss, service disruption or security incidents from using or relying on it. Review and test anything before you use it in systems you own or are authorized to change. See the book's [copyright page](book/000a-title-and-copyright.md#copyright-and-notices) for the full notice.
+
+## Copyright
+
+Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
+
+You may read this book for your own learning.
+No part of it may be republished or redistributed without the
+author's written permission.
