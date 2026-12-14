@@ -8,6 +8,12 @@ The full text of *Solving Production AI Challenges: A Field Guide for Technology
 
 **Repository:** https://github.com/sanjoykumarmalik/solving-production-ai-challenges
 
+---
+
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/the-boardroom-ai-handbook/main/book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+
+---
+
 ## What the book covers
 
 Chapter 1 defines the **Enterprise Agent Fleet Platform**, one running system that every later chapter refers to, with fixed identifiers for its components (F1–F8, X1–X10), external systems (S1–S9), contracts (K1–K8) and workload assumptions (A1–A12). Chapters 2 to 102 each address one production AI challenge and answer four questions:
