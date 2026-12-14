@@ -62,6 +62,35 @@ The book uses no company or person names, real or fictitious. Systems and roles 
 | `book/images/` | Cover image. |
 | `SOURCES.md` | Every chapter's references with retrieval dates. |
 
+## Open Knowledge Initiative
+
+*Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects* is an open knowledge initiative. Its goal is to help CTOs, Heads of AI, Chief AI Officers, and principal architects diagnose and resolve the challenges that appear when AI systems move from pilot to production.
+
+### Open Access
+
+This book is free for everyone.
+
+- No registration, subscription, or membership is required.
+- There is no paywall of any kind.
+- It is open to technology professionals anywhere in the world.
+- Readers are encouraged to share what they learn and engage with the community.
+
+### Content Development Philosophy
+
+The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+
+Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the challenges selected, the diagnostic reasoning, the leadership directives, the verification criteria, and whether the guidance holds up in an enterprise setting.
+
+The initiative is curated and maintained by **Sanjoy Kumar Malik**.
+
+### Continuous Improvement
+
+This book is a living knowledge repository. It is kept current with a commitment to technical accuracy, enterprise relevance, and practical value. Chapter references are maintained in a public source list with retrieval dates, and entries are re-dated whenever they are updated.
+
+The material is meant for professional development and education. Incident narratives are illustrative, and workload figures, capacities, costs, and service objectives are assumptions, not benchmarks. Readers should evaluate the concepts, frameworks, and recommendations critically, apply their own professional judgment, and adapt them to their own organizational and business contexts. Anything should be reviewed and tested before it is used in systems you own or are authorized to change.
+
+Feedback makes the book better. Suggestions, constructive criticism, and alternative perspectives are all welcome, and they help improve its quality, depth, and practical relevance.
+
 ## Disclaimer
 
 Everything here (text, code, configuration, queries, runbooks, decision tables and figures) is provided "as is", without warranty of any kind. Workload figures, capacities, costs and service objectives are illustrative assumptions, not benchmarks. The author accepts no liability for any damages, charges, financial loss, data loss, service disruption or security incidents from using or relying on it. Review and test anything before you use it in systems you own or are authorized to change. See the book's [copyright page](book/000a-title-and-copyright.md#copyright-and-notices) for the full notice.
