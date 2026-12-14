@@ -1,14 +1,12 @@
-<p align="center"><img src="book/images/cover.jpg" width="320" alt="Solving Production AI Challenges by Sanjoy Kumar Malik"></p>
-
 # Solving Production AI Challenges
 
 The full text of *Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects*, for CTOs, Heads of AI, Chief AI Officers and Principal Architects. One Markdown file per chapter; diagrams are Mermaid, which GitHub renders in place.
 
+<p align="center"><img src="book/images/cover.jpg" height="2400" width="1600" alt="Solving Production AI Challenges by Sanjoy Kumar Malik"></p>
+
 **Read the book:** start at [book/](book/README.md), which has a linked table of contents. The [annotated table of contents](book/000c-annotated-table-of-contents.md) maps every challenge to its symptom, leadership decision, affected platform component and acceptance test.
 
 **Repository:** https://github.com/sanjoykumarmalik/solving-production-ai-challenges
-
-**Sources:** [SOURCES.md](SOURCES.md) is the book's Appendix B: every chapter's references, in chapter order, with retrieval dates. It is kept here so it can be updated after publication; edit it directly and give each changed entry a new date.
 
 ## What the book covers
 
