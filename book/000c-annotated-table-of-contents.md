@@ -1,6 +1,6 @@
 # Annotated Table of Contents
 
-Each challenge entry gives the **symptom** a leader would observe, the **leadership decision** the chapter resolves, the **affected component or contract** from [Chapter 1](001-enterprise-agent-fleet-platform.md), and the **acceptance test** that proves the fix. Component and contract identifiers are listed in [Appendix A](103-appendix-a-platform-reference.md).
+Each challenge describes the **observable symptom**, identifies the **leadership decision** required, maps the issue to the **affected component or contract** defined in [Chapter 1](001-enterprise-agent-fleet-platform.md), and specifies the acceptance test used to verify the effectiveness of the proposed solution. A complete list of component and contract identifiers is available in [Appendix A](103-appendix-a-platform-reference.md).
 
 ## Part I: The Enterprise Agent Fleet Platform
 
