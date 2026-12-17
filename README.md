@@ -69,7 +69,11 @@ The book uses no company or person names, real or fictitious. Systems and roles 
 
 ## Open Knowledge Initiative
 
-*Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects* is an open knowledge initiative. Its goal is to help CTOs, Heads of AI, Chief AI Officers, and principal architects diagnose and resolve the challenges that appear when AI systems move from pilot to production.
+*Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects* is an open knowledge initiative designed to help CTOs, Heads of AI, Chief AI Officers, and principal architects navigate the complexities of transitioning AI systems from pilot to production and operating them at enterprise scale.
+
+Its goal is to equip technology leaders and architects with practical frameworks, architectural patterns, diagnostic approaches, and actionable solutions to address production AI challenges across scalability, reliability, security, governance, observability, cost efficiency, and business value realization.
+
+This book is freely accessible to the global technology community. Readers are encouraged to explore the material, apply the concepts, share the repository, and contribute to its continuous improvement. Attribution to the original repository is appreciated.
 
 ### Open Access
 
@@ -82,7 +86,7 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+The book follows a human-led, AI-generated approach to knowledge development. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
 
 Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the challenges selected, the diagnostic reasoning, the leadership directives, the verification criteria, and whether the guidance holds up in an enterprise setting.
 
@@ -99,11 +103,3 @@ Feedback makes the book better. Suggestions, constructive criticism, and alterna
 ## Disclaimer
 
 Everything here (text, code, configuration, queries, runbooks, decision tables and figures) is provided "as is", without warranty of any kind. Workload figures, capacities, costs and service objectives are illustrative assumptions, not benchmarks. The author accepts no liability for any damages, charges, financial loss, data loss, service disruption or security incidents from using or relying on it. Review and test anything before you use it in systems you own or are authorized to change. See the book's [copyright page](book/000a-title-and-copyright.md#copyright-and-notices) for the full notice.
-
-## Copyright
-
-Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
-
-You may read this book for your own learning.
-No part of it may be republished or redistributed without the
-author's written permission.
