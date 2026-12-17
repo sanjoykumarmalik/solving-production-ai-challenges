@@ -67,6 +67,28 @@ The book uses no company or person names, real or fictitious. Systems and roles 
 | `book/images/` | Cover image. |
 | `SOURCES.md` | Every chapter's references with retrieval dates. |
 
+## Disclaimer
+
+All materials in this repository, including architectural patterns, reference architectures, diagrams, code snippets, configurations, queries, runbooks, decision tables, calculations, implementation examples, and engineering guidance, are provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only.
+
+This book has been developed using generative AI under human direction. The materials may contain inaccuracies, omissions, outdated information, or AI-generated errors. No guarantee is made regarding their accuracy, completeness, reliability, suitability, or fitness for any particular purpose.
+
+The Enterprise Agent Fleet Platform presented in this book is an illustrative reference architecture designed to support learning, architectural reasoning, and problem-solving. It does not represent a universally applicable or independently certified production architecture.
+
+All incident narratives are illustrative and do not describe any specific organization, customer, or actual event. Workload assumptions, capacity estimates, cost projections, performance metrics, service-level objectives, calculated expectations, and simulated results are context-dependent and should not be interpreted as universal benchmarks or guaranteed outcomes. Measurements obtained from cited sources should be evaluated within their original context.
+
+The proposed solutions, architectural recommendations, diagnostic approaches, and operational procedures require independent assessment, adaptation, validation, security review, and testing before implementation. Their effectiveness depends on the specific business context, system architecture, workload characteristics, infrastructure, operational maturity, and organizational constraints.
+
+You are responsible for independently reviewing and securing all implementations, protecting sensitive and proprietary information, verifying current technology and service provider capabilities, establishing appropriate monitoring and recovery mechanisms, and ensuring compliance with applicable laws, regulatory requirements, contractual obligations, and organizational policies.
+
+You should use these materials only in environments you own or are authorized to use. You are responsible for assessing the impact of production changes, establishing appropriate safeguards and rollback procedures, managing associated infrastructure and AI service costs, and cleaning up any resources created.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for any damages, financial losses, unexpected cloud or API charges, data loss, privacy breaches, security incidents, incorrect AI-generated outputs, unintended agent actions, performance degradation, service outages, business interruptions, or other consequences arising from the use of or reliance on these materials.
+
+These materials do not constitute legal, financial, medical, regulatory, or compliance advice. Consult qualified professionals and responsible organizational stakeholders wherever appropriate.
+
+Use these materials at your own risk and exercise independent professional judgment.
+
 ## Open Knowledge Initiative
 
 *Solving Production AI Challenges: A Field Guide for Technology Leaders and Architects* is an open knowledge initiative designed to help CTOs, Heads of AI, Chief AI Officers, and principal architects navigate the complexities of transitioning AI systems from pilot to production and operating them at enterprise scale.
@@ -100,6 +122,3 @@ The material is meant for professional development and education. Incident narra
 
 Feedback makes the book better. Suggestions, constructive criticism, and alternative perspectives are all welcome, and they help improve its quality, depth, and practical relevance.
 
-## Disclaimer
-
-Everything here (text, code, configuration, queries, runbooks, decision tables and figures) is provided "as is", without warranty of any kind. Workload figures, capacities, costs and service objectives are illustrative assumptions, not benchmarks. The author accepts no liability for any damages, charges, financial loss, data loss, service disruption or security incidents from using or relying on it. Review and test anything before you use it in systems you own or are authorized to change. See the book's [copyright page](book/000a-title-and-copyright.md#copyright-and-notices) for the full notice.
